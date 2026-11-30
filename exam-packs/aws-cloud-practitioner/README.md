@@ -86,7 +86,7 @@ Each table follows one exam domain. The first column is a short form of the offi
 | Exam task statement | Where FSPY-V3 taught it | Your gap | Close it with |
 | --- | --- | --- | --- |
 | 1.1 Benefits of the AWS Cloud: global reach, high availability, elasticity, agility | MAP lesson "What a cloud is: IaaS, PaaS and serverless"; MAP lesson "AWS, Azure, Google Cloud and DigitalOcean side by side" | AWS's own list of six advantages, and its words for them | CPE module 1; [Six advantages of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html) |
-| 1.2 Design principles: the Well-Architected Framework and its six pillars | Not taught | The six pillars and how they differ | CPE module 13; [The pillars of the framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html) |
+| 1.2 Design principles: the Well-Architected Framework and its six pillars | Not taught | The six pillars and how they differ | CPE module 13; [Cloud Workloads: the six pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/workloads.html) |
 | 1.3 Migration: the Cloud Adoption Framework and migration strategies | Not taught | AWS CAF perspectives and outcomes; the seven migration strategies; migration tools | CPE module 12; [An Overview of the AWS Cloud Adoption Framework](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html) |
 | 1.4 Cloud economics: fixed and variable costs, licences, rightsizing, automation, economies of scale | MAP lesson "How cloud billing works, and how bills surprise people"; P8 lesson "Cloud pricing: storage, requests, compute time and data out"; P11 lesson "Infrastructure as code: declare, plan, apply and state" | Bring Your Own License compared with licence-included; rightsizing; on-premises costs | CPE module 11; [How AWS Pricing Works](https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/) |
 
@@ -129,7 +129,7 @@ FSPY-V3 did not teach these services and ideas. Learn them from zero. Each line 
 | Service or idea | In a few words | Official page |
 | --- | --- | --- |
 | Six advantages of cloud computing | AWS's list of why the cloud helps a business | <https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html> |
-| AWS Well-Architected Framework | Six pillars of good design: operational excellence, security, reliability, performance efficiency, cost optimisation, sustainability | <https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html> |
+| AWS Well-Architected Framework | Six pillars of good design: operational excellence, security, reliability, performance efficiency, cost optimisation, sustainability | <https://docs.aws.amazon.com/wellarchitected/latest/framework/workloads.html> |
 | AWS Well-Architected Tool | A free console tool that reviews a workload against the pillars | <https://docs.aws.amazon.com/wellarchitected/latest/userguide/> |
 | AWS Cloud Adoption Framework (AWS CAF) | Guidance on how an organisation moves to the cloud, in six perspectives | <https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html> |
 | Migration strategies | The seven ways to move an application, such as rehost and refactor | <https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html> |

@@ -57,8 +57,8 @@ On paper:
 Watch: CPE module 13, "Well-Architected Solutions".
 
 Read:
-- The six pillars: <https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html>
-- Reliability design principles: <https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-dp.html>
+- The six pillars: <https://docs.aws.amazon.com/wellarchitected/latest/framework/workloads.html>
+- Reliability design principles: <https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-design-principles.html>
 - Sustainability design principles: <https://docs.aws.amazon.com/wellarchitected/latest/framework/sus-design-principles.html>
 
 On paper: draw a table with one row for each pillar. Write what the pillar cares about, and one thing Shortly did for it in P13.
@@ -129,7 +129,7 @@ Answer in writing, without notes. Then check each answer on the linked page.
 
 Answers:
 1. Trade fixed expense for variable expense; benefit from massive economies of scale; stop guessing capacity; increase speed and agility; stop spending money running and maintaining data centres; go global in minutes. [Six advantages](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
-2. Operational excellence, security, reliability, performance efficiency, cost optimization, sustainability. [The pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html)
+2. Operational excellence, security, reliability, performance efficiency, cost optimization, sustainability. [The pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/workloads.html)
 3. Rehost ("lift and shift"). Repurchase ("drop and shop"). [Migration strategies](https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html)
 4. One or more separate data centres in a Region, with redundant power, networking and connectivity, in separate buildings. More than one zone protects you from the failure of one location. [Global infrastructure](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/global-infrastructure.html)
 5. On EC2, you do. Under Lambda, AWS does. [Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/) and [What is AWS Lambda?](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
