@@ -46,7 +46,7 @@ Domain 4, task 4.1. <https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instanc
 
 **10. D. Reliability**
 "Automatically recover from failure" and "Test recovery procedures" are two of the five design principles of the reliability pillar.
-Domain 1, task 1.2. <https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-dp.html>
+Domain 1, task 1.2. <https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-design-principles.html>
 
 **11. A. AWS Fargate**
 Fargate runs containers with Amazon ECS without servers or clusters of EC2 instances for you to manage.

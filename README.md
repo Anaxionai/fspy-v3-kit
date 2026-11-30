@@ -6,7 +6,7 @@ Your task briefs link to files in this kit.
 
 ## Get the kit
 
-Run this once, in Git Bash, in week 2:
+Run this once, in Git Bash, in week 2 (Launchpad task 26):
 
 ```bash
 cd ~ && git clone https://github.com/Anaxionai/fspy-v3-kit.git
